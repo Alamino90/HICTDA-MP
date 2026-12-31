@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it."
+title: "HICTDA-MP: Multiparameter Persistent Homology Descriptors of Hi-C Chromatin Contact Data"
+type: software
+version: 0.1.0
+date-released: 2027-01-01
+license: Apache-2.0
+authors:
+  - family-names: "Mustafa"
+    given-names: "Alamin"
+    affiliation: "Faculty of Medicine, Al-Neelain University, Khartoum, Sudan"
+    orcid: "https://orcid.org/0000-0003-1129-6284"
