@@ -42,4 +42,4 @@ Alamin Mustafa<sup>1</sup> (January 2027)
 
 ## License
 
-Apache License 2.0. Put your name or institution in `NOTICE`.
+Apache License 2.0. Alamin Mustafa
