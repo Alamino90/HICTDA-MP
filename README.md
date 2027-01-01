@@ -43,3 +43,9 @@ Alamin Mustafa<sup>1</sup> (January 2027)
 ## License
 
 Apache License 2.0. Alamin Mustafa
+
+## Citation
+
+A research paper describing the methodology and applications of HICTDA-MP is forthcoming. Its full bibliographic reference and DOI will be added to this repository once available. Please check back for citation updates. In the meantime, please cite and acknowledge this repository when using HICTDA-MP in your research.
+
+
