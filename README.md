@@ -24,6 +24,10 @@ Python:
 
 Notebook or Colab: see `notebooks/quickstart.ipynb`.
 
+## Examples and Ease of Implementation
+
+Several practical, ready-to-run examples have been added to make HICTDA-MP straightforward to implement, even for users with limited experience.
+
 ## Outputs
 
 | file | content |
