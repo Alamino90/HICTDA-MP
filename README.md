@@ -5,8 +5,7 @@ distance (delta) and the fraction of densest bins kept. **Read [LIMITATIONS.md](
 
 ## Install (Python 3.9+)
 
-    pip install "./hictda-mp-0.1.0.zip[ui]"
-    hictda-mp --self-check
+    pip install "hictda-mp[ui]
 
 ## Use
 
